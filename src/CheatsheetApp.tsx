@@ -72,7 +72,7 @@ type TableBlockProps = {
 /** A compact reference table; first column is the row header. */
 function TableBlock({ table }: TableBlockProps) {
   return (
-    <div className="cheatsheet-table">
+    <div className={table.text ? 'cheatsheet-table text' : 'cheatsheet-table'}>
       <table>
         <thead>
           <tr>
@@ -83,7 +83,7 @@ function TableBlock({ table }: TableBlockProps) {
         </thead>
         <tbody>
           {table.rows.map(([head, ...cells]) => (
-            <tr key={head}>
+            <tr key={`${head}-${cells[0]}`}>
               <th>{head}</th>
               {cells.map((c, i) => (
                 <td key={table.columns[i + 1]}>{c}</td>

@@ -9,6 +9,8 @@ export type Command = {
 export type Table = {
   columns: string[]
   rows: string[][]
+  /** Wrapping, left-aligned prose cells instead of a centered ✕ matrix. */
+  text?: boolean
 }
 
 /** A titled group of related snippets, optionally with a table. */

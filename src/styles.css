@@ -333,6 +333,18 @@ button:disabled {
   font-weight: 700;
 }
 
+.cheatsheet-table.text th,
+.cheatsheet-table.text td {
+  text-align: left;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.cheatsheet-table.text td {
+  color: inherit;
+  font-weight: 400;
+}
+
 .qr-camera {
   display: block;
   width: 100%;

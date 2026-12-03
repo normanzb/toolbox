@@ -21,6 +21,7 @@ A client-side Ethereum developer toolbox built with React + Vite + [viem](https:
 
 Filterable, copyable snippets, one tab per topic:
 
+- **Ethereum** — secp256k1 math, how keys, addresses and signatures are derived, nonces, replacing or cancelling a pending tx, transaction types and EIP-1559 fees
 - **Foundry** — cast / anvil / forge: probing nodes, simulating transfers, forking mainnet with a custom chain ID, impersonation and other anvil state tricks
 - **vmalert tests** — vmalert-tool unit test layout, `input_series` value notation, alert and query assertions
 - **Grafana queries** — MetricsQL and LogsQL panel queries, Grafana variables, logs-as-table setup
