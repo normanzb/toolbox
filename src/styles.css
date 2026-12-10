@@ -340,6 +340,10 @@ button:disabled {
   vertical-align: top;
 }
 
+.cheatsheet-table.text table {
+  width: 100%;
+}
+
 .cheatsheet-table.text td {
   color: inherit;
   font-weight: 400;

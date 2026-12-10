@@ -11,6 +11,8 @@ export type Table = {
   rows: string[][]
   /** Wrapping, left-aligned prose cells instead of a centered ✕ matrix. */
   text?: boolean
+  /** Fixed column widths, so stacked tables line up. */
+  widths?: string[]
 }
 
 /** A titled group of related snippets, optionally with a table. */

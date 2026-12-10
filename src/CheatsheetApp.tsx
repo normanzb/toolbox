@@ -73,7 +73,14 @@ type TableBlockProps = {
 function TableBlock({ table }: TableBlockProps) {
   return (
     <div className={table.text ? 'cheatsheet-table text' : 'cheatsheet-table'}>
-      <table>
+      <table style={table.widths && { tableLayout: 'fixed' }}>
+        {table.widths && (
+          <colgroup>
+            {table.widths.map((w, i) => (
+              <col key={table.columns[i]} style={{ width: w }} />
+            ))}
+          </colgroup>
+        )}
         <thead>
           <tr>
             {table.columns.map((c) => (
