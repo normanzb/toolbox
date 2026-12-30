@@ -4,7 +4,7 @@ A client-side Ethereum developer toolbox built with React + Vite + [viem](https:
 
 ## Tools
 
-- **Private key / public key / address** — generate a random private key, or paste one to derive its uncompressed public key and address
+- **Private key / public key / address** — generate a random private key, or paste one to derive its uncompressed public key and address. Shows the address as a QR code, also for an address pasted without a key
 - **Sign** — sign an EIP-191 personal message or a raw 32-byte hash with the key from the private key card
 - **Keccak-256** — hash text or hex bytes; shows the 4-byte selector, e.g. `keccak256("MintPaused()")[0:4] = 0xd7d248ba`
 - **EIP-1967 proxy resolver** — read a proxy's implementation, beacon, and admin slots via any CORS-enabled JSON-RPC endpoint
